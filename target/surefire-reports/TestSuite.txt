@@ -1,0 +1,671 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 40, Failures: 39, Errors: 0, Skipped: 0, Time elapsed: 2,608.575 s <<< FAILURE! - in TestSuite
+com.cvol.tests.android.LoginTest.forgottenPasswordAndBacklinksFunctionality  Time elapsed: 61.239 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.TextView[@text='Back'] (tried for 60 second(s) with 500 milliseconds interval)
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: bc485355-5515-43d4-bd76-36fc7200e8be
+	at com.cvol.tests.android.LoginTest.forgottenPasswordAndBacklinksFunctionality(LoginTest.java:104)
+
+com.cvol.tests.android.LoginTest.loginWithInvalidUsernameAndPassword  Time elapsed: 61.772 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id='emailInput'] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.LoginTest.loginWithInvalidUsernameAndPassword(LoginTest.java:70)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.EditText[@resource-id='emailInput']
+	at com.cvol.tests.android.LoginTest.loginWithInvalidUsernameAndPassword(LoginTest.java:70)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@57ac2910 (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.LoginTest.loginWithInvalidUsernameAndPassword(LoginTest.java:70)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [bc485355-5515-43d4-bd76-36fc7200e8be, findElement {using=xpath, value=//android.widget.EditText[@resource-id='emailInput']}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: bc485355-5515-43d4-bd76-36fc7200e8be
+	at com.cvol.tests.android.LoginTest.loginWithInvalidUsernameAndPassword(LoginTest.java:70)
+
+com.cvol.tests.android.LoginTest.loginWithValidCredentials  Time elapsed: 61.886 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id='emailInput'] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.LoginTest.loginWithValidCredentials(LoginTest.java:54)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.EditText[@resource-id='emailInput']
+	at com.cvol.tests.android.LoginTest.loginWithValidCredentials(LoginTest.java:54)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@68b4e7b5 (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.LoginTest.loginWithValidCredentials(LoginTest.java:54)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [bc485355-5515-43d4-bd76-36fc7200e8be, findElement {using=xpath, value=//android.widget.EditText[@resource-id='emailInput']}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: bc485355-5515-43d4-bd76-36fc7200e8be
+	at com.cvol.tests.android.LoginTest.loginWithValidCredentials(LoginTest.java:54)
+
+com.cvol.tests.android.LoginTest.validateCrossIconAndPasswordToggleBehavior  Time elapsed: 61.42 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id='emailInput'] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.LoginTest.validateCrossIconAndPasswordToggleBehavior(LoginTest.java:82)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.EditText[@resource-id='emailInput']
+	at com.cvol.tests.android.LoginTest.validateCrossIconAndPasswordToggleBehavior(LoginTest.java:82)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@43f670f3 (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.LoginTest.validateCrossIconAndPasswordToggleBehavior(LoginTest.java:82)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [bc485355-5515-43d4-bd76-36fc7200e8be, findElement {using=xpath, value=//android.widget.EditText[@resource-id='emailInput']}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: bc485355-5515-43d4-bd76-36fc7200e8be
+	at com.cvol.tests.android.LoginTest.validateCrossIconAndPasswordToggleBehavior(LoginTest.java:82)
+
+com.cvol.tests.android.LoginTest.validationOfCloseIconLinkOnForgotPasswordPage  Time elapsed: 62.382 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Located by By.xpath: //android.widget.Button[@resource-id="closeButton"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.LoginTest.validationOfCloseIconLinkOnForgotPasswordPage(LoginTest.java:139)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.Button[@resource-id="closeButton"]
+	at com.cvol.tests.android.LoginTest.validationOfCloseIconLinkOnForgotPasswordPage(LoginTest.java:139)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@6c42c856 (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.LoginTest.validationOfCloseIconLinkOnForgotPasswordPage(LoginTest.java:139)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [bc485355-5515-43d4-bd76-36fc7200e8be, findElement {using=xpath, value=//android.widget.Button[@resource-id="closeButton"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: bc485355-5515-43d4-bd76-36fc7200e8be
+	at com.cvol.tests.android.LoginTest.validationOfCloseIconLinkOnForgotPasswordPage(LoginTest.java:139)
+
+com.cvol.tests.android.HomeTest.navigationOfElements  Time elapsed: 61.902 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Located by By.xpath: //android.widget.Button[@resource-id="closeButton"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.HomeTest.navigationOfElements(HomeTest.java:63)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.Button[@resource-id="closeButton"]
+	at com.cvol.tests.android.HomeTest.navigationOfElements(HomeTest.java:63)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@175f1ff5 (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.HomeTest.navigationOfElements(HomeTest.java:63)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [a71e67c9-4d88-4b86-a8d8-bb7d5ca27845, findElement {using=xpath, value=//android.widget.Button[@resource-id="closeButton"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: a71e67c9-4d88-4b86-a8d8-bb7d5ca27845
+	at com.cvol.tests.android.HomeTest.navigationOfElements(HomeTest.java:63)
+
+com.cvol.tests.android.HomeTest.validateAutoSuggestionForKeywordAndLocation  Time elapsed: 61.123 s  <<< FAILURE!
+java.lang.AssertionError: Test failed due to exception: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@content-desc="Job Title"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.HomeTest.validateAutoSuggestionForKeywordAndLocation(HomeTest.java:119)
+
+com.cvol.tests.android.HomeTest.validateTermsAndConditionsAndPrivacyPolicy  Time elapsed: 20.96 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Located by By.xpath: //android.widget.EditText[@content-desc="Job Title"] (tried for 20 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.HomeTest.validateTermsAndConditionsAndPrivacyPolicy(HomeTest.java:99)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.EditText[@content-desc="Job Title"]
+	at com.cvol.tests.android.HomeTest.validateTermsAndConditionsAndPrivacyPolicy(HomeTest.java:99)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@6160ae57 (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.HomeTest.validateTermsAndConditionsAndPrivacyPolicy(HomeTest.java:99)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [a71e67c9-4d88-4b86-a8d8-bb7d5ca27845, findElement {using=xpath, value=//android.widget.EditText[@content-desc="Job Title"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: a71e67c9-4d88-4b86-a8d8-bb7d5ca27845
+	at com.cvol.tests.android.HomeTest.validateTermsAndConditionsAndPrivacyPolicy(HomeTest.java:99)
+
+com.cvol.tests.android.HomeTest.verifyHomePageLayout  Time elapsed: 61.324 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Located by By.xpath: //android.widget.EditText[@content-desc="Job Title"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.HomeTest.verifyHomePageLayout(HomeTest.java:57)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.EditText[@content-desc="Job Title"]
+	at com.cvol.tests.android.HomeTest.verifyHomePageLayout(HomeTest.java:57)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@55b0d752 (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.HomeTest.verifyHomePageLayout(HomeTest.java:57)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [a71e67c9-4d88-4b86-a8d8-bb7d5ca27845, findElement {using=xpath, value=//android.widget.EditText[@content-desc="Job Title"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: a71e67c9-4d88-4b86-a8d8-bb7d5ca27845
+	at com.cvol.tests.android.HomeTest.verifyHomePageLayout(HomeTest.java:57)
+
+com.cvol.tests.android.HomeTest.verifyMobileGestures  Time elapsed: 0.798 s  <<< FAILURE!
+java.lang.RuntimeException: Failed to perform gesture: mobile: clickGesture
+	at com.cvol.tests.android.HomeTest.verifyMobileGestures(HomeTest.java:80)
+Caused by: org.openqa.selenium.UnsupportedCommandException: 
+Unknown mobile command "clickGesture". Only shell,execEmuConsoleCommand,dragGesture,flingGesture,doubleClickGesture,longClickGesture,pinchCloseGesture,pinchOpenGesture,swipeGesture,scrollGesture,scrollBackTo,scroll,viewportScreenshot,viewportRect,deepLink,startLogsBroadcast,stopLogsBroadcast,acceptAlert,dismissAlert,batteryInfo,deviceInfo,getDeviceTime,changePermissions,getPermissions,performEditorAction,startScreenStreaming,stopScreenStreaming,getNotifications,listSms,type,sensorSet,deleteFile,clearApp,startActivity,startService,stopService,broadcast,getContexts,installMultipleApks,unlock commands are supported.
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [a71e67c9-4d88-4b86-a8d8-bb7d5ca27845, executeScript {script=mobile: clickGesture, args=[{elementId=00000000-0000-003f-ffff-ffff0000005b}]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: a71e67c9-4d88-4b86-a8d8-bb7d5ca27845
+	at com.cvol.tests.android.HomeTest.verifyMobileGestures(HomeTest.java:80)
+
+com.cvol.tests.android.RegisterCandidateTest.checkPasswordVisibilityToggleBehavior  Time elapsed: 61.389 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="passwordInput"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.RegisterCandidateTest.checkPasswordVisibilityToggleBehavior(RegisterCandidateTest.java:91)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.EditText[@resource-id="passwordInput"]
+	at com.cvol.tests.android.RegisterCandidateTest.checkPasswordVisibilityToggleBehavior(RegisterCandidateTest.java:91)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@6ff0f19e (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.RegisterCandidateTest.checkPasswordVisibilityToggleBehavior(RegisterCandidateTest.java:91)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [99ccfe41-9479-49af-86d2-6fd3fb702563, findElement {using=xpath, value=//android.widget.EditText[@resource-id="passwordInput"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 99ccfe41-9479-49af-86d2-6fd3fb702563
+	at com.cvol.tests.android.RegisterCandidateTest.checkPasswordVisibilityToggleBehavior(RegisterCandidateTest.java:91)
+
+com.cvol.tests.android.RegisterCandidateTest.clickOnCrossIconPage4[Mobile, Automation, 10010, +12053274506, Test Analyst, $20,001 - $30,000, 2](1)  Time elapsed: 62.109 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.RegisterCandidateTest.clickOnCrossIconPage4(RegisterCandidateTest.java:284)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"]
+	at com.cvol.tests.android.RegisterCandidateTest.clickOnCrossIconPage4(RegisterCandidateTest.java:284)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@7b14a0a4 (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.RegisterCandidateTest.clickOnCrossIconPage4(RegisterCandidateTest.java:284)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [99ccfe41-9479-49af-86d2-6fd3fb702563, findElement {using=xpath, value=//android.widget.EditText[@resource-id="text-input-outlined"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 99ccfe41-9479-49af-86d2-6fd3fb702563
+	at com.cvol.tests.android.RegisterCandidateTest.clickOnCrossIconPage4(RegisterCandidateTest.java:284)
+
+com.cvol.tests.android.RegisterCandidateTest.registerACandidateWithExistingCredentials  Time elapsed: 62.54 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.RegisterCandidateTest.registerACandidateWithExistingCredentials(RegisterCandidateTest.java:113)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"]
+	at com.cvol.tests.android.RegisterCandidateTest.registerACandidateWithExistingCredentials(RegisterCandidateTest.java:113)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@7b1d3c2f (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.RegisterCandidateTest.registerACandidateWithExistingCredentials(RegisterCandidateTest.java:113)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [99ccfe41-9479-49af-86d2-6fd3fb702563, findElement {using=xpath, value=//android.widget.EditText[@resource-id="text-input-outlined"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 99ccfe41-9479-49af-86d2-6fd3fb702563
+	at com.cvol.tests.android.RegisterCandidateTest.registerACandidateWithExistingCredentials(RegisterCandidateTest.java:113)
+
+com.cvol.tests.android.RegisterCandidateTest.registerCandidateSuccessfullyWithOutPage4Details[Mobile, Automation, 10010, +12053274506, Test Analyst, $20,001 - $30,000, 2](1)  Time elapsed: 63.228 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.RegisterCandidateTest.registerCandidateSuccessfullyWithOutPage4Details(RegisterCandidateTest.java:236)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"]
+	at com.cvol.tests.android.RegisterCandidateTest.registerCandidateSuccessfullyWithOutPage4Details(RegisterCandidateTest.java:236)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@6ed54c0d (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.RegisterCandidateTest.registerCandidateSuccessfullyWithOutPage4Details(RegisterCandidateTest.java:236)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [99ccfe41-9479-49af-86d2-6fd3fb702563, findElement {using=xpath, value=//android.widget.EditText[@resource-id="text-input-outlined"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 99ccfe41-9479-49af-86d2-6fd3fb702563
+	at com.cvol.tests.android.RegisterCandidateTest.registerCandidateSuccessfullyWithOutPage4Details(RegisterCandidateTest.java:236)
+
+com.cvol.tests.android.RegisterCandidateTest.registerCandidateSuccessfullyWithPage4Details[Mobile, Automation, 10010, +12053274506, Test Analyst, $20,001 - $30,000, 2, 2 Weeks, Up to 3 miles, Yes, No](1)  Time elapsed: 62.804 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.RegisterCandidateTest.registerCandidateSuccessfullyWithPage4Details(RegisterCandidateTest.java:217)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"]
+	at com.cvol.tests.android.RegisterCandidateTest.registerCandidateSuccessfullyWithPage4Details(RegisterCandidateTest.java:217)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@10e63c9e (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.RegisterCandidateTest.registerCandidateSuccessfullyWithPage4Details(RegisterCandidateTest.java:217)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [99ccfe41-9479-49af-86d2-6fd3fb702563, findElement {using=xpath, value=//android.widget.EditText[@resource-id="text-input-outlined"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 99ccfe41-9479-49af-86d2-6fd3fb702563
+	at com.cvol.tests.android.RegisterCandidateTest.registerCandidateSuccessfullyWithPage4Details(RegisterCandidateTest.java:217)
+
+com.cvol.tests.android.RegisterCandidateTest.validateCrossButtonAndResumeUploadMessages  Time elapsed: 63.067 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.RegisterCandidateTest.validateCrossButtonAndResumeUploadMessages(RegisterCandidateTest.java:134)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"]
+	at com.cvol.tests.android.RegisterCandidateTest.validateCrossButtonAndResumeUploadMessages(RegisterCandidateTest.java:134)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@23c1a4d7 (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.RegisterCandidateTest.validateCrossButtonAndResumeUploadMessages(RegisterCandidateTest.java:134)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [99ccfe41-9479-49af-86d2-6fd3fb702563, findElement {using=xpath, value=//android.widget.EditText[@resource-id="text-input-outlined"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 99ccfe41-9479-49af-86d2-6fd3fb702563
+	at com.cvol.tests.android.RegisterCandidateTest.validateCrossButtonAndResumeUploadMessages(RegisterCandidateTest.java:134)
+
+com.cvol.tests.android.RegisterCandidateTest.validateLinksOnRegistrationPageOne  Time elapsed: 63.359 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.TextView[@text="Candidate Login"] (tried for 60 second(s) with 500 milliseconds interval)
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 99ccfe41-9479-49af-86d2-6fd3fb702563
+	at com.cvol.tests.android.RegisterCandidateTest.validateLinksOnRegistrationPageOne(RegisterCandidateTest.java:75)
+
+com.cvol.tests.android.RegisterCandidateTest.validatePage4DropdownValues[Mobile, Automation, 10010, +12053274506, Test Analyst, $20,001 - $30,000, 2](1)  Time elapsed: 62.044 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.RegisterCandidateTest.validatePage4DropdownValues(RegisterCandidateTest.java:257)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"]
+	at com.cvol.tests.android.RegisterCandidateTest.validatePage4DropdownValues(RegisterCandidateTest.java:257)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@29d7c04 (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.RegisterCandidateTest.validatePage4DropdownValues(RegisterCandidateTest.java:257)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [99ccfe41-9479-49af-86d2-6fd3fb702563, findElement {using=xpath, value=//android.widget.EditText[@resource-id="text-input-outlined"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 99ccfe41-9479-49af-86d2-6fd3fb702563
+	at com.cvol.tests.android.RegisterCandidateTest.validatePage4DropdownValues(RegisterCandidateTest.java:257)
+
+com.cvol.tests.android.RegisterCandidateTest.validateRegistrationPage3ErrorMessages  Time elapsed: 62.383 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.RegisterCandidateTest.validateRegistrationPage3ErrorMessages(RegisterCandidateTest.java:171)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"]
+	at com.cvol.tests.android.RegisterCandidateTest.validateRegistrationPage3ErrorMessages(RegisterCandidateTest.java:171)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@7dcd1e82 (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.RegisterCandidateTest.validateRegistrationPage3ErrorMessages(RegisterCandidateTest.java:171)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [99ccfe41-9479-49af-86d2-6fd3fb702563, findElement {using=xpath, value=//android.widget.EditText[@resource-id="text-input-outlined"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 99ccfe41-9479-49af-86d2-6fd3fb702563
+	at com.cvol.tests.android.RegisterCandidateTest.validateRegistrationPage3ErrorMessages(RegisterCandidateTest.java:171)
+
+com.cvol.tests.android.RegisterCandidateTest.validationOfResumeParsingValuesOnPage3  Time elapsed: 63.229 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.RegisterCandidateTest.validationOfResumeParsingValuesOnPage3(RegisterCandidateTest.java:197)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"]
+	at com.cvol.tests.android.RegisterCandidateTest.validationOfResumeParsingValuesOnPage3(RegisterCandidateTest.java:197)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@122be098 (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.RegisterCandidateTest.validationOfResumeParsingValuesOnPage3(RegisterCandidateTest.java:197)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [99ccfe41-9479-49af-86d2-6fd3fb702563, findElement {using=xpath, value=//android.widget.EditText[@resource-id="text-input-outlined"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 99ccfe41-9479-49af-86d2-6fd3fb702563
+	at com.cvol.tests.android.RegisterCandidateTest.validationOfResumeParsingValuesOnPage3(RegisterCandidateTest.java:197)
+
+com.cvol.tests.android.RegisterCandidateTest.verifyEmailAndPasswordErrorMessages  Time elapsed: 62.262 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.RegisterCandidateTest.verifyEmailAndPasswordErrorMessages(RegisterCandidateTest.java:66)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"]
+	at com.cvol.tests.android.RegisterCandidateTest.verifyEmailAndPasswordErrorMessages(RegisterCandidateTest.java:66)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@3e049510 (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.RegisterCandidateTest.verifyEmailAndPasswordErrorMessages(RegisterCandidateTest.java:66)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [99ccfe41-9479-49af-86d2-6fd3fb702563, findElement {using=xpath, value=//android.widget.EditText[@resource-id="text-input-outlined"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 99ccfe41-9479-49af-86d2-6fd3fb702563
+	at com.cvol.tests.android.RegisterCandidateTest.verifyEmailAndPasswordErrorMessages(RegisterCandidateTest.java:66)
+
+com.cvol.tests.android.RegisterCandidateTest.verifyNavigationToLoginPageFromRegistrationPage  Time elapsed: 63.426 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Located by By.xpath: //android.widget.Button[@resource-id="closeButton"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.RegisterCandidateTest.verifyNavigationToLoginPageFromRegistrationPage(RegisterCandidateTest.java:309)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.Button[@resource-id="closeButton"]
+	at com.cvol.tests.android.RegisterCandidateTest.verifyNavigationToLoginPageFromRegistrationPage(RegisterCandidateTest.java:309)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@5a3d69be (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.RegisterCandidateTest.verifyNavigationToLoginPageFromRegistrationPage(RegisterCandidateTest.java:309)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [99ccfe41-9479-49af-86d2-6fd3fb702563, findElement {using=xpath, value=//android.widget.Button[@resource-id="closeButton"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 99ccfe41-9479-49af-86d2-6fd3fb702563
+	at com.cvol.tests.android.RegisterCandidateTest.verifyNavigationToLoginPageFromRegistrationPage(RegisterCandidateTest.java:309)
+
+com.cvol.tests.android.RegisterCandidateTest.verifyTermsAndConditionsAndPrivacyPolicy  Time elapsed: 65.635 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Located by By.xpath: //android.widget.Image[@text="Resume-Library"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.RegisterCandidateTest.verifyTermsAndConditionsAndPrivacyPolicy(RegisterCandidateTest.java:318)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.Image[@text="Resume-Library"]
+	at com.cvol.tests.android.RegisterCandidateTest.verifyTermsAndConditionsAndPrivacyPolicy(RegisterCandidateTest.java:318)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@7828dfdf (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.RegisterCandidateTest.verifyTermsAndConditionsAndPrivacyPolicy(RegisterCandidateTest.java:318)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [99ccfe41-9479-49af-86d2-6fd3fb702563, findElement {using=xpath, value=//android.widget.Image[@text="Resume-Library"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 99ccfe41-9479-49af-86d2-6fd3fb702563
+	at com.cvol.tests.android.RegisterCandidateTest.verifyTermsAndConditionsAndPrivacyPolicy(RegisterCandidateTest.java:318)
+
+com.cvol.tests.android.DeleteMyAccountTest.validateDeleteMyAccountAndVerifyDeletedAccount[Mobile, Automation, 10010, +12053274506, Test Analyst, $20,001 - $30,000, 2](1)  Time elapsed: 62.226 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.DeleteMyAccountTest.validateDeleteMyAccountAndVerifyDeletedAccount(DeleteMyAccountTest.java:84)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"]
+	at com.cvol.tests.android.DeleteMyAccountTest.validateDeleteMyAccountAndVerifyDeletedAccount(DeleteMyAccountTest.java:84)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@5c688652 (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.DeleteMyAccountTest.validateDeleteMyAccountAndVerifyDeletedAccount(DeleteMyAccountTest.java:84)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [cca30fb1-eae7-47de-bb88-95b56512a89e, findElement {using=xpath, value=//android.widget.EditText[@resource-id="text-input-outlined"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: cca30fb1-eae7-47de-bb88-95b56512a89e
+	at com.cvol.tests.android.DeleteMyAccountTest.validateDeleteMyAccountAndVerifyDeletedAccount(DeleteMyAccountTest.java:84)
+
+com.cvol.tests.android.DeleteMyAccountTest.validateDeleteMyAccountCancelRequest[Mobile, Automation, 10010, +12053274506, Test Analyst, $20,001 - $30,000, 2](1)  Time elapsed: 62.565 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.DeleteMyAccountTest.validateDeleteMyAccountCancelRequest(DeleteMyAccountTest.java:57)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"]
+	at com.cvol.tests.android.DeleteMyAccountTest.validateDeleteMyAccountCancelRequest(DeleteMyAccountTest.java:57)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@49418647 (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.DeleteMyAccountTest.validateDeleteMyAccountCancelRequest(DeleteMyAccountTest.java:57)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [cca30fb1-eae7-47de-bb88-95b56512a89e, findElement {using=xpath, value=//android.widget.EditText[@resource-id="text-input-outlined"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: cca30fb1-eae7-47de-bb88-95b56512a89e
+	at com.cvol.tests.android.DeleteMyAccountTest.validateDeleteMyAccountCancelRequest(DeleteMyAccountTest.java:57)
+
+com.cvol.tests.android.DeleteMyAccountTest.validateKeepMyAccountRequest[Mobile, Automation, 10010, +12053274506, Test Analyst, $20,001 - $30,000, 2](1)  Time elapsed: 61.807 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.DeleteMyAccountTest.validateKeepMyAccountRequest(DeleteMyAccountTest.java:108)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"]
+	at com.cvol.tests.android.DeleteMyAccountTest.validateKeepMyAccountRequest(DeleteMyAccountTest.java:108)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@5a0c12c4 (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.DeleteMyAccountTest.validateKeepMyAccountRequest(DeleteMyAccountTest.java:108)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [cca30fb1-eae7-47de-bb88-95b56512a89e, findElement {using=xpath, value=//android.widget.EditText[@resource-id="text-input-outlined"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: cca30fb1-eae7-47de-bb88-95b56512a89e
+	at com.cvol.tests.android.DeleteMyAccountTest.validateKeepMyAccountRequest(DeleteMyAccountTest.java:108)
+
+com.cvol.tests.android.DeleteMyAccountTest.verifyProfileAndSettingsSectionAsALoggedOutUser  Time elapsed: 61.587 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Located by By.xpath: //android.widget.TextView[@resource-id="Profile_tab_label"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.DeleteMyAccountTest.verifyProfileAndSettingsSectionAsALoggedOutUser(DeleteMyAccountTest.java:123)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.TextView[@resource-id="Profile_tab_label"]
+	at com.cvol.tests.android.DeleteMyAccountTest.verifyProfileAndSettingsSectionAsALoggedOutUser(DeleteMyAccountTest.java:123)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@5c46c041 (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.DeleteMyAccountTest.verifyProfileAndSettingsSectionAsALoggedOutUser(DeleteMyAccountTest.java:123)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [cca30fb1-eae7-47de-bb88-95b56512a89e, findElement {using=xpath, value=//android.widget.TextView[@resource-id="Profile_tab_label"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: cca30fb1-eae7-47de-bb88-95b56512a89e
+	at com.cvol.tests.android.DeleteMyAccountTest.verifyProfileAndSettingsSectionAsALoggedOutUser(DeleteMyAccountTest.java:123)
+
+com.cvol.tests.android.MySettingsTest.loginAsACandidateAndDownloadMyInformationValidation  Time elapsed: 61.909 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id='emailInput'] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.MySettingsTest.loginAsACandidateAndDownloadMyInformationValidation(MySettingsTest.java:125)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.EditText[@resource-id='emailInput']
+	at com.cvol.tests.android.MySettingsTest.loginAsACandidateAndDownloadMyInformationValidation(MySettingsTest.java:125)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@5009928d (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.MySettingsTest.loginAsACandidateAndDownloadMyInformationValidation(MySettingsTest.java:125)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [67ea0697-0708-4b74-a552-536f12048407, findElement {using=xpath, value=//android.widget.EditText[@resource-id='emailInput']}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 67ea0697-0708-4b74-a552-536f12048407
+	at com.cvol.tests.android.MySettingsTest.loginAsACandidateAndDownloadMyInformationValidation(MySettingsTest.java:125)
+
+com.cvol.tests.android.MySettingsTest.registerAsCandidateAndChangePasswordValidation[Mobile, Automation, 10010, +12053274506, Test Analyst, $20,001 - $30,000, 2](1)  Time elapsed: 61.883 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.MySettingsTest.registerAsCandidateAndChangePasswordValidation(MySettingsTest.java:59)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"]
+	at com.cvol.tests.android.MySettingsTest.registerAsCandidateAndChangePasswordValidation(MySettingsTest.java:59)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@44e237f4 (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.MySettingsTest.registerAsCandidateAndChangePasswordValidation(MySettingsTest.java:59)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [67ea0697-0708-4b74-a552-536f12048407, findElement {using=xpath, value=//android.widget.EditText[@resource-id="text-input-outlined"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 67ea0697-0708-4b74-a552-536f12048407
+	at com.cvol.tests.android.MySettingsTest.registerAsCandidateAndChangePasswordValidation(MySettingsTest.java:59)
+
+com.cvol.tests.android.JobAlertsTest.accessAndVerifyJobAlertsPageAsLoggedOutUser  Time elapsed: 64.023 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Located by By.xpath: //android.widget.Button[@resource-id="backButton"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.JobAlertsTest.accessAndVerifyJobAlertsPageAsLoggedOutUser(JobAlertsTest.java:65)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.Button[@resource-id="backButton"]
+	at com.cvol.tests.android.JobAlertsTest.accessAndVerifyJobAlertsPageAsLoggedOutUser(JobAlertsTest.java:65)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@2479f096 (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.JobAlertsTest.accessAndVerifyJobAlertsPageAsLoggedOutUser(JobAlertsTest.java:65)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [1d5024d1-ef59-4fc7-abf5-fa571c314c53, findElement {using=xpath, value=//android.widget.Button[@resource-id="backButton"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 1d5024d1-ef59-4fc7-abf5-fa571c314c53
+	at com.cvol.tests.android.JobAlertsTest.accessAndVerifyJobAlertsPageAsLoggedOutUser(JobAlertsTest.java:65)
+
+com.cvol.tests.android.JobAlertsTest.deactivateJobAlertCancelJobAlertDeletionAndDeleteJobAlertForRegisteredCandidate[Mobile, Automation, 10010, +12053274506, Test Analyst, $20,001 - $30,000, 2](1)  Time elapsed: 62.412 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.JobAlertsTest.deactivateJobAlertCancelJobAlertDeletionAndDeleteJobAlertForRegisteredCandidate(JobAlertsTest.java:145)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"]
+	at com.cvol.tests.android.JobAlertsTest.deactivateJobAlertCancelJobAlertDeletionAndDeleteJobAlertForRegisteredCandidate(JobAlertsTest.java:145)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@174cc2e5 (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.JobAlertsTest.deactivateJobAlertCancelJobAlertDeletionAndDeleteJobAlertForRegisteredCandidate(JobAlertsTest.java:145)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [1d5024d1-ef59-4fc7-abf5-fa571c314c53, findElement {using=xpath, value=//android.widget.EditText[@resource-id="text-input-outlined"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 1d5024d1-ef59-4fc7-abf5-fa571c314c53
+	at com.cvol.tests.android.JobAlertsTest.deactivateJobAlertCancelJobAlertDeletionAndDeleteJobAlertForRegisteredCandidate(JobAlertsTest.java:145)
+
+com.cvol.tests.android.JobAlertsTest.editJobAlertForRegisteredCandidate[Mobile, Automation, 10010, +12053274506, Test Analyst, $20,001 - $30,000, 2](1)  Time elapsed: 62.431 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.JobAlertsTest.editJobAlertForRegisteredCandidate(JobAlertsTest.java:205)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"]
+	at com.cvol.tests.android.JobAlertsTest.editJobAlertForRegisteredCandidate(JobAlertsTest.java:205)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@31ce3af5 (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.JobAlertsTest.editJobAlertForRegisteredCandidate(JobAlertsTest.java:205)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [1d5024d1-ef59-4fc7-abf5-fa571c314c53, findElement {using=xpath, value=//android.widget.EditText[@resource-id="text-input-outlined"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 1d5024d1-ef59-4fc7-abf5-fa571c314c53
+	at com.cvol.tests.android.JobAlertsTest.editJobAlertForRegisteredCandidate(JobAlertsTest.java:205)
+
+com.cvol.tests.android.JobAlertsTest.validateCreateAJobAlertPageFieldsAsAExistingCandidate  Time elapsed: 61.521 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id='emailInput'] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.JobAlertsTest.validateCreateAJobAlertPageFieldsAsAExistingCandidate(JobAlertsTest.java:274)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.EditText[@resource-id='emailInput']
+	at com.cvol.tests.android.JobAlertsTest.validateCreateAJobAlertPageFieldsAsAExistingCandidate(JobAlertsTest.java:274)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@24095582 (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.JobAlertsTest.validateCreateAJobAlertPageFieldsAsAExistingCandidate(JobAlertsTest.java:274)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [1d5024d1-ef59-4fc7-abf5-fa571c314c53, findElement {using=xpath, value=//android.widget.EditText[@resource-id='emailInput']}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 1d5024d1-ef59-4fc7-abf5-fa571c314c53
+	at com.cvol.tests.android.JobAlertsTest.validateCreateAJobAlertPageFieldsAsAExistingCandidate(JobAlertsTest.java:274)
+
+com.cvol.tests.android.JobAlertsTest.verifyJobAlertForRegisteredCandidateAndValidationWithExistingJobAlert[Mobile, Automation, 10010, +12053274506, Test Analyst, $20,001 - $30,000, 2](1)  Time elapsed: 62.91 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.JobAlertsTest.verifyJobAlertForRegisteredCandidateAndValidationWithExistingJobAlert(JobAlertsTest.java:78)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"]
+	at com.cvol.tests.android.JobAlertsTest.verifyJobAlertForRegisteredCandidateAndValidationWithExistingJobAlert(JobAlertsTest.java:78)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@18857eb0 (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.JobAlertsTest.verifyJobAlertForRegisteredCandidateAndValidationWithExistingJobAlert(JobAlertsTest.java:78)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [1d5024d1-ef59-4fc7-abf5-fa571c314c53, findElement {using=xpath, value=//android.widget.EditText[@resource-id="text-input-outlined"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 1d5024d1-ef59-4fc7-abf5-fa571c314c53
+	at com.cvol.tests.android.JobAlertsTest.verifyJobAlertForRegisteredCandidateAndValidationWithExistingJobAlert(JobAlertsTest.java:78)
+
+com.cvol.tests.android.MyProfileTest.registerAsACandidateAndValidateProgressBarPercentageAndUpdatedDetails[Mobile, Automation, 10010, +12053274506, Test Analyst, $20,001 - $30,000, 2](1)  Time elapsed: 61.432 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.MyProfileTest.registerAsACandidateAndValidateProgressBarPercentageAndUpdatedDetails(MyProfileTest.java:91)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"]
+	at com.cvol.tests.android.MyProfileTest.registerAsACandidateAndValidateProgressBarPercentageAndUpdatedDetails(MyProfileTest.java:91)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@6462d56d (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.MyProfileTest.registerAsACandidateAndValidateProgressBarPercentageAndUpdatedDetails(MyProfileTest.java:91)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [0ac56b9d-db8b-46ec-926e-9a9213c24694, findElement {using=xpath, value=//android.widget.EditText[@resource-id="text-input-outlined"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 0ac56b9d-db8b-46ec-926e-9a9213c24694
+	at com.cvol.tests.android.MyProfileTest.registerAsACandidateAndValidateProgressBarPercentageAndUpdatedDetails(MyProfileTest.java:91)
+
+com.cvol.tests.android.MyProfileTest.registerAsACandidateAndValidateReplaceResumeMessages[Mobile, Automation, 10010, +12053274506, Test Analyst, $20,001 - $30,000, 2](1)  Time elapsed: 62.232 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.MyProfileTest.registerAsACandidateAndValidateReplaceResumeMessages(MyProfileTest.java:57)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"]
+	at com.cvol.tests.android.MyProfileTest.registerAsACandidateAndValidateReplaceResumeMessages(MyProfileTest.java:57)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@11c0c265 (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.MyProfileTest.registerAsACandidateAndValidateReplaceResumeMessages(MyProfileTest.java:57)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [0ac56b9d-db8b-46ec-926e-9a9213c24694, findElement {using=xpath, value=//android.widget.EditText[@resource-id="text-input-outlined"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 0ac56b9d-db8b-46ec-926e-9a9213c24694
+	at com.cvol.tests.android.MyProfileTest.registerAsACandidateAndValidateReplaceResumeMessages(MyProfileTest.java:57)
+
+com.cvol.tests.android.JobSearchTest.verify20JobsPerPageAndMoreJobsAndBackToTopButton  Time elapsed: 61.513 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@content-desc="Job Title"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.JobSearchTest.verify20JobsPerPageAndMoreJobsAndBackToTopButton(JobSearchTest.java:74)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.EditText[@content-desc="Job Title"]
+	at com.cvol.tests.android.JobSearchTest.verify20JobsPerPageAndMoreJobsAndBackToTopButton(JobSearchTest.java:74)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@59605862 (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.JobSearchTest.verify20JobsPerPageAndMoreJobsAndBackToTopButton(JobSearchTest.java:74)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [4affc9b7-9754-4732-8f35-75c2fdd39ca7, findElement {using=xpath, value=//android.widget.EditText[@content-desc="Job Title"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 4affc9b7-9754-4732-8f35-75c2fdd39ca7
+	at com.cvol.tests.android.JobSearchTest.verify20JobsPerPageAndMoreJobsAndBackToTopButton(JobSearchTest.java:74)
+
+com.cvol.tests.android.JobSearchTest.verifyJobSearchWithInvalidKeywordLocation  Time elapsed: 62.443 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Located by By.xpath: //android.view.ViewGroup[@content-desc="Job title, keywords or company"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.JobSearchTest.verifyJobSearchWithInvalidKeywordLocation(JobSearchTest.java:86)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.view.ViewGroup[@content-desc="Job title, keywords or company"]
+	at com.cvol.tests.android.JobSearchTest.verifyJobSearchWithInvalidKeywordLocation(JobSearchTest.java:86)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@9df3cd7 (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.JobSearchTest.verifyJobSearchWithInvalidKeywordLocation(JobSearchTest.java:86)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [4affc9b7-9754-4732-8f35-75c2fdd39ca7, findElement {using=xpath, value=//android.view.ViewGroup[@content-desc="Job title, keywords or company"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 4affc9b7-9754-4732-8f35-75c2fdd39ca7
+	at com.cvol.tests.android.JobSearchTest.verifyJobSearchWithInvalidKeywordLocation(JobSearchTest.java:86)
+
+com.cvol.tests.android.JobSearchTest.verifyJobSearchWithKeywordLocationAndDistance  Time elapsed: 60.651 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@content-desc="Job Title"] (tried for 60 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.JobSearchTest.verifyJobSearchWithKeywordLocationAndDistance(JobSearchTest.java:51)
+Caused by: org.openqa.selenium.NoSuchElementException: Can't locate an element by this strategy: By.xpath: //android.widget.EditText[@content-desc="Job Title"]
+	at com.cvol.tests.android.JobSearchTest.verifyJobSearchWithKeywordLocationAndDistance(JobSearchTest.java:51)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for io.appium.java_client.pagefactory.AppiumElementLocator$WaitingFunction@8df4134 (tried for 1 second(s) with 500 milliseconds interval)
+	at com.cvol.tests.android.JobSearchTest.verifyJobSearchWithKeywordLocationAndDistance(JobSearchTest.java:51)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [4affc9b7-9754-4732-8f35-75c2fdd39ca7, findElement {using=xpath, value=//android.widget.EditText[@content-desc="Job Title"]}]
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 4affc9b7-9754-4732-8f35-75c2fdd39ca7
+	at com.cvol.tests.android.JobSearchTest.verifyJobSearchWithKeywordLocationAndDistance(JobSearchTest.java:51)
+

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Mobile Native app Test Suite">
+    <listeners>
+        <listener class-name="com.rl.base.RetryListener"/>
+        <listener class-name="com.rl.utils.ExtentTestListener"/>
+    </listeners>
+    <test name="RL Regression Suite">
+        <classes>
+<!--                        <class name="com.rl.tests.android.LoginTest"/>-->
+            <!--            <class name="com.rl.tests.android.HomeTest"/>-->
+            <!--            <class name="com.rl.tests.android.RegisterCandidateTest"/>-->
+<!--                        <class name="com.rl.tests.android.DeleteMyAccountTest"/>-->
+<!--                        <class name="com.rl.tests.android.MySettingsTest"/>-->
+            <class name="com.rl.tests.android.JobAlertsTest"/>
+<!--            <class name="com.rl.tests.android.RegAndApplyTest"/>
+            <methods>
+                <include name="editJobAlertForRegisteredCandidate" />
+            </methods>
+<!--            <class name="com.rl.tests.android.MyProfileTest"/>-->
+            <!--            <class name="com.rl.tests.android.CommonTest"/>-->
+<!--            <class name="com.rl.tests.android.JobSearchTest"/>-->
+        </classes>
+    </test>
+    <test name="CVL Regression Suite">
+        <classes>
+            <!--                        <class name="com.cvl.tests.android.LoginTest"/>-->
+            <!--            <class name="com.cvl.tests.android.HomeTest"/>-->
+            <!--            <class name="com.cvl.tests.android.RegisterCandidateTest"/>-->
+            <!--                        <class name="com.cvl.tests.android.DeleteMyAccountTest"/>-->
+            <!--                        <class name="com.cvl.tests.android.MySettingsTest"/>-->
+            <class name="com.cvl.tests.android.JobAlertsTest"/>
+            <methods>
+                <include name="editJobAlertForRegisteredCandidate" />
+            </methods>
+            <!--            <class name="com.cvl.tests.android.MyProfileTest"/>-->
+            <!--            <class name="com.rl.tests.android.CommonTest"/>-->
+            <!--            <class name="com.cvl.tests.android.JobSearchTest"/>-->
+<!--                        <class name="com.cvol.tests.android.LoginTest"/>-->
+            <!--            <class name="com.cvol.tests.android.HomeTest"/>-->
+            <!--            <class name="com.cvol.tests.android.RegisterCandidateTest"/>-->
+<!--                        <class name="com.cvol.tests.android.DeleteMyAccountTest"/>-->
+<!--                        <class name="com.cvol.tests.android.MySettingsTest"/>-->
+<!--            <class name="com.cvol.tests.android.JobAlertsTest"/>-->
+<!--            <class name="com.cvol.tests.android.MyProfileTest"/>-->
+            <!--            <class name="com.cvol.tests.android.CommonTest"/>-->
+<!--            <class name="com.cvol.tests.android.JobSearchTest"/>-->
+        </classes>
+    </test>
+</suite>

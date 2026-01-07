@@ -1,0 +1,7 @@
+First Name: Radu
+Last Name: Buzoianu
+Address: Beverly Hills, California, 90210, US
+Phone: +12053274506
+current Job Title: Senior Developer
+
+Something something dark side

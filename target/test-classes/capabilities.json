@@ -1,0 +1,25 @@
+{
+  "androidLocal": {
+    "platformName": "Android",
+    "deviceName": "emulator-5554",
+    "automationName": "UiAutomator2"
+  },
+  "androidLambda": {
+    "platformName": "Android",
+    "deviceName": "Samsung Galaxy S22",
+    "automationName": "UiAutomator2",
+    "platformVersion": "13"
+  },
+  "iosLocal": {
+    "platformName": "iOS",
+    "deviceName": "iPhone 14 Pro",
+    "automationName": "UiAutomator2",
+    "platformVersion": "16.2"
+  },
+  "iosLambda": {
+    "platformName": "iOS",
+    "deviceName": "iPhone 15 Pro",
+    "automationName": "XCUITest",
+    "platformVersion": "17.0"
+  }
+}

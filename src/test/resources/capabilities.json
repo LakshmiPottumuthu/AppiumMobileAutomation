@@ -1,0 +1,26 @@
+{
+  "androidLocal": {
+    "platformName": "Android",
+    "deviceName": "emulator-5554",
+    "automationName": "UiAutomator2"
+  },
+  "androidLambda": {
+    "platformName": "Android",
+    "deviceName": "Samsung Galaxy S22",
+    "automationName": "UiAutomator2",
+    "platformVersion": "13"
+  },
+  "iosLocal": {
+    "platformName": "iOS",
+    "deviceName": "iPhone 15 Pro",
+    "automationName": "XCUITest",
+    "platformVersion": "17.0",
+    "udid": "4BC47105-53F0-4634-A556-972040A9BF98"
+  },
+  "iosLambda": {
+    "platformName": "iOS",
+    "deviceName": "iPhone 15 Pro",
+    "automationName": "XCUITest",
+    "platformVersion": "17.0"
+  }
+}

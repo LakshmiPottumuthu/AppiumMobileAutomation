@@ -1,0 +1,12 @@
+com/cvol/pages/android/AccountPage.class
+com/cvol/tests/android/LoginTest.class
+com/cvol/tests/android/JobAlertsTest.class
+com/cvol/tests/android/HomeTest.class
+com/cvol/pages/android/LoginPage.class
+com/cvol/pages/android/HomePage.class
+com/cvol/pages/android/JobAlertsPage.class
+com/cvol/base/BaseTest.class
+com/cvol/testData/JobAlertsPageData.class
+com/cvol/base/RetryListener.class
+com/cvol/tests/android/RegisterCandidateTest.class
+com/cvol/pages/android/RegisterCandidatePage.class

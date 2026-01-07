@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Mobile Native app Test Suite]" verbose="0">
+  <listeners>
+    <listener class-name="com.cvol.base.RetryListener"/>
+    <listener class-name="com.cvol.utils.ExtentTestListener"/>
+  </listeners>
+  <test thread-count="5" name="Regression Suite(failed)" verbose="0">
+    <classes>
+      <class name="com.cvol.tests.android.DeleteMyAccountTest">
+        <methods>
+          <include name="validateDeleteMyAccountCancelRequest" invocation-numbers="0"/>
+          <include name="setUpTest"/>
+          <include name="tearDown"/>
+          <include name="tearDown"/>
+          <include name="verifyProfileAndSettingsSectionAsALoggedOutUser"/>
+          <include name="validateKeepMyAccountRequest" invocation-numbers="0"/>
+          <include name="setUp"/>
+          <include name="validateDeleteMyAccountAndVerifyDeletedAccount" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- com.cvol.tests.android.DeleteMyAccountTest -->
+      <class name="com.cvol.tests.android.JobAlertsTest">
+        <methods>
+          <include name="validateCreateAJobAlertPageFieldsAsAExistingCandidate"/>
+          <include name="setUpTest"/>
+          <include name="verifyJobAlertForRegisteredCandidateAndValidationWithExistingJobAlert" invocation-numbers="0"/>
+          <include name="editJobAlertForRegisteredCandidate" invocation-numbers="0"/>
+          <include name="tearDown"/>
+          <include name="tearDown"/>
+          <include name="deactivateJobAlertCancelJobAlertDeletionAndDeleteJobAlertForRegisteredCandidate" invocation-numbers="0"/>
+          <include name="accessAndVerifyJobAlertsPageAsLoggedOutUser"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.cvol.tests.android.JobAlertsTest -->
+      <class name="com.cvol.tests.android.HomeTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="navigationOfElements"/>
+          <include name="setUpTest"/>
+          <include name="validateAutoSuggestionForKeywordAndLocation"/>
+          <include name="tearDown"/>
+          <include name="verifyHomePageLayout"/>
+          <include name="verifyMobileGestures"/>
+          <include name="setUp"/>
+          <include name="validateTermsAndConditionsAndPrivacyPolicy"/>
+        </methods>
+      </class> <!-- com.cvol.tests.android.HomeTest -->
+      <class name="com.cvol.tests.android.LoginTest">
+        <methods>
+          <include name="loginWithInvalidUsernameAndPassword"/>
+          <include name="setUpTest"/>
+          <include name="validateCrossIconAndPasswordToggleBehavior"/>
+          <include name="tearDown"/>
+          <include name="validationOfCloseIconLinkOnForgotPasswordPage"/>
+          <include name="tearDown"/>
+          <include name="forgottenPasswordAndBacklinksFunctionality"/>
+          <include name="loginWithValidCredentials"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.cvol.tests.android.LoginTest -->
+      <class name="com.cvol.tests.android.MySettingsTest">
+        <methods>
+          <include name="registerAsCandidateAndChangePasswordValidation" invocation-numbers="0"/>
+          <include name="loginAsACandidateAndDownloadMyInformationValidation"/>
+          <include name="tearDown"/>
+          <include name="tearDown"/>
+          <include name="setUpTest"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.cvol.tests.android.MySettingsTest -->
+      <class name="com.cvol.tests.android.JobSearchTest">
+        <methods>
+          <include name="verify20JobsPerPageAndMoreJobsAndBackToTopButton"/>
+          <include name="tearDown"/>
+          <include name="verifyJobSearchWithInvalidKeywordLocation"/>
+          <include name="setUpTest"/>
+          <include name="verifyJobSearchWithKeywordLocationAndDistance"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.cvol.tests.android.JobSearchTest -->
+      <class name="com.cvol.tests.android.RegisterCandidateTest">
+        <methods>
+          <include name="clickOnCrossIconPage4" invocation-numbers="0"/>
+          <include name="tearDown"/>
+          <include name="verifyTermsAndConditionsAndPrivacyPolicy"/>
+          <include name="validateRegistrationPage3ErrorMessages"/>
+          <include name="validationOfResumeParsingValuesOnPage3"/>
+          <include name="verifyEmailAndPasswordErrorMessages"/>
+          <include name="checkPasswordVisibilityToggleBehavior"/>
+          <include name="registerCandidateSuccessfullyWithPage4Details" invocation-numbers="0"/>
+          <include name="validateCrossButtonAndResumeUploadMessages"/>
+          <include name="validatePage4DropdownValues" invocation-numbers="0"/>
+          <include name="tearDown"/>
+          <include name="verifyNavigationToLoginPageFromRegistrationPage"/>
+          <include name="validateLinksOnRegistrationPageOne"/>
+          <include name="setUp"/>
+          <include name="registerACandidateWithExistingCredentials"/>
+          <include name="setUpTest"/>
+          <include name="registerCandidateSuccessfullyWithOutPage4Details" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- com.cvol.tests.android.RegisterCandidateTest -->
+      <class name="com.cvol.tests.android.MyProfileTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="registerAsACandidateAndValidateReplaceResumeMessages" invocation-numbers="0"/>
+          <include name="registerAsACandidateAndValidateProgressBarPercentageAndUpdatedDetails" invocation-numbers="0"/>
+          <include name="setUpTest"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.cvol.tests.android.MyProfileTest -->
+    </classes>
+  </test> <!-- Regression Suite(failed) -->
+</suite> <!-- Failed suite [Mobile Native app Test Suite] -->

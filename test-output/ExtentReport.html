@@ -1,0 +1,1942 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title></title>
+<link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@d6562a79075e061305ccfdb82f01e5e195e2d307/spark/css/spark-style.css" rel="stylesheet" />
+<link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@7cc78ce/spark/js/jsontree.js"></script>
+<style type="text/css"></style></head><body class="spa -report standard">
+  <div class="app">
+    <div class="layout">
+<div class="header navbar">
+<div class="vheader">
+<div class="nav-logo">
+<a href="#">
+<div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png')"></div>
+</a>
+</div>
+<ul class="nav-left">
+<li class="search-box">
+<a class="search-toggle" href="#">
+<i class="search-icon fa fa-search"></i>
+<i class="search-icon-close fa fa-close"></i>
+</a>
+</li>
+<li class="search-input"><input id="search-tests" class="form-control" type="text" placeholder="Search..."></li>
+</ul>
+<ul class="nav-right">
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary"></span></a>
+</li>
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Jun 9, 2025 11:49:04 am</span></a>
+</li>
+</ul>
+</div>
+</div><div class="side-nav">
+<div class="side-nav-inner">
+<ul class="side-nav-menu">
+<li class="nav-item dropdown" onclick="toggleView('test-view')">
+<a id="nav-test" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-list"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+<a id="nav-dashboard" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bar-chart"></i></span>
+</a>
+</li>
+</ul>
+</div>
+</div>      <div class="vcontainer">
+        <div class="main-content">
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+<ul class="tools pull-left">
+<li><a href="#"><span class="font-size-14">Tests</span></a></li>
+</ul>
+<ul class="tools text-right">
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>
+<a class="dropdown-item" status="fail" href="#"><span>Fail</span><span class="status danger"></span></a>
+<div class="dropdown-divider"></div>
+<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+</ul>
+</li>
+</ul>
+</div>    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item"  status="fail" test-id="1"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">forgottenPasswordAndBacklinksFunctionality</p>
+            <p class="text-sm">
+              <span>11:49:05</span> / <span>00:01:01:060</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">forgottenPasswordAndBacklinksFunctionality</h5>
+<span class='badge badge-success'>06.09.2025 11:49:05</span>
+<span class='badge badge-danger'>06.09.2025 11:50:06</span>
+<span class='badge badge-default'>00:01:01:060</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:49:05</td>
+        <td>
+          clicked login link on Home page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>11:50:06</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.TextView[@text='Back'] (tried for 60 second(s) with 500 milliseconds interval)
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: bc485355-5515-43d4-bd76-36fc7200e8be
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="2"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">loginWithInvalidUsernameAndPassword</p>
+            <p class="text-sm">
+              <span>11:50:11</span> / <span>00:01:01:771</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">loginWithInvalidUsernameAndPassword</h5>
+<span class='badge badge-success'>06.09.2025 11:50:11</span>
+<span class='badge badge-danger'>06.09.2025 11:51:12</span>
+<span class='badge badge-default'>00:01:01:771</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=2</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>11:51:12</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id='emailInput'] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="3"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">loginWithValidCredentials</p>
+            <p class="text-sm">
+              <span>11:51:16</span> / <span>00:01:01:886</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">loginWithValidCredentials</h5>
+<span class='badge badge-success'>06.09.2025 11:51:16</span>
+<span class='badge badge-danger'>06.09.2025 11:52:18</span>
+<span class='badge badge-default'>00:01:01:886</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=3</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:51:17</td>
+        <td>
+          Click on Login button on home page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>11:52:18</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id='emailInput'] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="4"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">validateCrossIconAndPasswordToggleBehavior</p>
+            <p class="text-sm">
+              <span>11:52:22</span> / <span>00:01:01:419</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">validateCrossIconAndPasswordToggleBehavior</h5>
+<span class='badge badge-success'>06.09.2025 11:52:22</span>
+<span class='badge badge-danger'>06.09.2025 11:53:23</span>
+<span class='badge badge-default'>00:01:01:419</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=4</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>11:52:23</td>
+        <td>
+          Click on Login button on home page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>11:53:23</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id='emailInput'] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="5"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">validationOfCloseIconLinkOnForgotPasswordPage</p>
+            <p class="text-sm">
+              <span>11:53:27</span> / <span>00:01:02:382</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">validationOfCloseIconLinkOnForgotPasswordPage</h5>
+<span class='badge badge-success'>06.09.2025 11:53:27</span>
+<span class='badge badge-danger'>06.09.2025 11:54:30</span>
+<span class='badge badge-default'>00:01:02:382</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=5</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>11:54:30</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for visibility of Located by By.xpath: //android.widget.Button[@resource-id="closeButton"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="6"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">navigationOfElements</p>
+            <p class="text-sm">
+              <span>11:54:38</span> / <span>00:01:01:901</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">navigationOfElements</h5>
+<span class='badge badge-success'>06.09.2025 11:54:38</span>
+<span class='badge badge-danger'>06.09.2025 11:55:40</span>
+<span class='badge badge-default'>00:01:01:901</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=6</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>11:55:40</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for visibility of Located by By.xpath: //android.widget.Button[@resource-id="closeButton"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="7"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">validateAutoSuggestionForKeywordAndLocation</p>
+            <p class="text-sm">
+              <span>11:55:44</span> / <span>00:01:01:101</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">validateAutoSuggestionForKeywordAndLocation</h5>
+<span class='badge badge-success'>06.09.2025 11:55:44</span>
+<span class='badge badge-danger'>06.09.2025 11:56:45</span>
+<span class='badge badge-default'>00:01:01:101</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=7</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>11:56:45</td>
+        <td>
+          Test Failed: Test failed due to exception: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@content-desc="Job Title"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="8"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">validateTermsAndConditionsAndPrivacyPolicy</p>
+            <p class="text-sm">
+              <span>11:56:49</span> / <span>00:00:20:960</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">validateTermsAndConditionsAndPrivacyPolicy</h5>
+<span class='badge badge-success'>06.09.2025 11:56:49</span>
+<span class='badge badge-danger'>06.09.2025 11:57:10</span>
+<span class='badge badge-default'>00:00:20:960</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=8</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>11:57:10</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for visibility of Located by By.xpath: //android.widget.EditText[@content-desc="Job Title"] (tried for 20 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="9"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyHomePageLayout</p>
+            <p class="text-sm">
+              <span>11:57:14</span> / <span>00:01:01:310</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">verifyHomePageLayout</h5>
+<span class='badge badge-success'>06.09.2025 11:57:14</span>
+<span class='badge badge-danger'>06.09.2025 11:58:15</span>
+<span class='badge badge-default'>00:01:01:310</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=9</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>11:58:15</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for visibility of Located by By.xpath: //android.widget.EditText[@content-desc="Job Title"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="10"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyMobileGestures</p>
+            <p class="text-sm">
+              <span>11:58:19</span> / <span>00:00:00:798</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">verifyMobileGestures</h5>
+<span class='badge badge-success'>06.09.2025 11:58:19</span>
+<span class='badge badge-danger'>06.09.2025 11:58:20</span>
+<span class='badge badge-default'>00:00:00:798</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=10</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>11:58:20</td>
+        <td>
+          Test Failed: Failed to perform gesture: mobile: clickGesture
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="11"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">checkPasswordVisibilityToggleBehavior</p>
+            <p class="text-sm">
+              <span>11:58:29</span> / <span>00:01:01:395</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">checkPasswordVisibilityToggleBehavior</h5>
+<span class='badge badge-success'>06.09.2025 11:58:29</span>
+<span class='badge badge-danger'>06.09.2025 11:59:31</span>
+<span class='badge badge-default'>00:01:01:395</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=11</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>11:59:31</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="passwordInput"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="12"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">clickOnCrossIconPage4</p>
+            <p class="text-sm">
+              <span>11:59:34</span> / <span>00:01:02:110</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">clickOnCrossIconPage4</h5>
+<span class='badge badge-success'>06.09.2025 11:59:34</span>
+<span class='badge badge-danger'>06.09.2025 12:00:37</span>
+<span class='badge badge-default'>00:01:02:110</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=12</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:00:37</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="13"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">registerACandidateWithExistingCredentials</p>
+            <p class="text-sm">
+              <span>12:00:40</span> / <span>00:01:02:541</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">registerACandidateWithExistingCredentials</h5>
+<span class='badge badge-success'>06.09.2025 12:00:40</span>
+<span class='badge badge-danger'>06.09.2025 12:01:43</span>
+<span class='badge badge-default'>00:01:02:541</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=13</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:01:43</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="14"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">registerCandidateSuccessfullyWithOutPage4Details</p>
+            <p class="text-sm">
+              <span>12:01:47</span> / <span>00:01:03:228</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">registerCandidateSuccessfullyWithOutPage4Details</h5>
+<span class='badge badge-success'>06.09.2025 12:01:47</span>
+<span class='badge badge-danger'>06.09.2025 12:02:50</span>
+<span class='badge badge-default'>00:01:03:228</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=14</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:02:50</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="15"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">registerCandidateSuccessfullyWithPage4Details</p>
+            <p class="text-sm">
+              <span>12:02:54</span> / <span>00:01:02:803</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">registerCandidateSuccessfullyWithPage4Details</h5>
+<span class='badge badge-success'>06.09.2025 12:02:54</span>
+<span class='badge badge-danger'>06.09.2025 12:03:56</span>
+<span class='badge badge-default'>00:01:02:803</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=15</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:03:56</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="16"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">validateCrossButtonAndResumeUploadMessages</p>
+            <p class="text-sm">
+              <span>12:04:00</span> / <span>00:01:03:068</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">validateCrossButtonAndResumeUploadMessages</h5>
+<span class='badge badge-success'>06.09.2025 12:04:00</span>
+<span class='badge badge-danger'>06.09.2025 12:05:03</span>
+<span class='badge badge-default'>00:01:03:068</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=16</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:05:03</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="17"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">validateLinksOnRegistrationPageOne</p>
+            <p class="text-sm">
+              <span>12:05:07</span> / <span>00:01:03:359</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">validateLinksOnRegistrationPageOne</h5>
+<span class='badge badge-success'>06.09.2025 12:05:07</span>
+<span class='badge badge-danger'>06.09.2025 12:06:11</span>
+<span class='badge badge-default'>00:01:03:359</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=17</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:06:11</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.TextView[@text="Candidate Login"] (tried for 60 second(s) with 500 milliseconds interval)
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '6.8.0-60-generic', java.version: '17.0.15'
+Driver info: io.appium.java_client.android.AndroidDriver
+Capabilities {appium:app: /home/lpottumuthu/mobile-ap..., appium:appPackage: com.resumelibrary.app.staging, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /home/lpottumuthu/mobile-ap..., automationName: UiAutomator2, deviceName: emulator-5554, disableIdLocatorAutocompletion: true, platformName: ANDROID}, appium:deviceApiLevel: 35, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableIdLocatorAutocompletion: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 15, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 99ccfe41-9479-49af-86d2-6fd3fb702563
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="18"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">validatePage4DropdownValues</p>
+            <p class="text-sm">
+              <span>12:06:15</span> / <span>00:01:02:044</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">validatePage4DropdownValues</h5>
+<span class='badge badge-success'>06.09.2025 12:06:15</span>
+<span class='badge badge-danger'>06.09.2025 12:07:17</span>
+<span class='badge badge-default'>00:01:02:044</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=18</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:07:17</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="19"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">validateRegistrationPage3ErrorMessages</p>
+            <p class="text-sm">
+              <span>12:07:21</span> / <span>00:01:02:385</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">validateRegistrationPage3ErrorMessages</h5>
+<span class='badge badge-success'>06.09.2025 12:07:21</span>
+<span class='badge badge-danger'>06.09.2025 12:08:23</span>
+<span class='badge badge-default'>00:01:02:385</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=19</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:08:23</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="20"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">validationOfResumeParsingValuesOnPage3</p>
+            <p class="text-sm">
+              <span>12:08:27</span> / <span>00:01:03:230</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">validationOfResumeParsingValuesOnPage3</h5>
+<span class='badge badge-success'>06.09.2025 12:08:27</span>
+<span class='badge badge-danger'>06.09.2025 12:09:30</span>
+<span class='badge badge-default'>00:01:03:230</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=20</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:09:30</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="21"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyEmailAndPasswordErrorMessages</p>
+            <p class="text-sm">
+              <span>12:09:34</span> / <span>00:01:02:261</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">verifyEmailAndPasswordErrorMessages</h5>
+<span class='badge badge-success'>06.09.2025 12:09:34</span>
+<span class='badge badge-danger'>06.09.2025 12:10:36</span>
+<span class='badge badge-default'>00:01:02:261</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=21</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:10:36</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="22"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyNavigationToLoginPageFromRegistrationPage</p>
+            <p class="text-sm">
+              <span>12:10:40</span> / <span>00:01:03:427</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">verifyNavigationToLoginPageFromRegistrationPage</h5>
+<span class='badge badge-success'>06.09.2025 12:10:40</span>
+<span class='badge badge-danger'>06.09.2025 12:11:44</span>
+<span class='badge badge-default'>00:01:03:427</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=22</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:11:44</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for visibility of Located by By.xpath: //android.widget.Button[@resource-id="closeButton"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="23"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyTermsAndConditionsAndPrivacyPolicy</p>
+            <p class="text-sm">
+              <span>12:11:48</span> / <span>00:01:05:616</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">verifyTermsAndConditionsAndPrivacyPolicy</h5>
+<span class='badge badge-success'>06.09.2025 12:11:48</span>
+<span class='badge badge-danger'>06.09.2025 12:12:53</span>
+<span class='badge badge-default'>00:01:05:616</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=23</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:12:53</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for visibility of Located by By.xpath: //android.widget.Image[@text="Resume-Library"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="24"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">validateDeleteMyAccountAndVerifyDeletedAccount</p>
+            <p class="text-sm">
+              <span>12:13:05</span> / <span>00:01:02:226</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">validateDeleteMyAccountAndVerifyDeletedAccount</h5>
+<span class='badge badge-success'>06.09.2025 12:13:05</span>
+<span class='badge badge-danger'>06.09.2025 12:14:07</span>
+<span class='badge badge-default'>00:01:02:226</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=24</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:13:05</td>
+        <td>
+          Clicking on Register Now link
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:14:07</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="25"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">validateDeleteMyAccountCancelRequest</p>
+            <p class="text-sm">
+              <span>12:14:11</span> / <span>00:01:02:565</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">validateDeleteMyAccountCancelRequest</h5>
+<span class='badge badge-success'>06.09.2025 12:14:11</span>
+<span class='badge badge-danger'>06.09.2025 12:15:13</span>
+<span class='badge badge-default'>00:01:02:565</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=25</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:14:12</td>
+        <td>
+          Clicking on Register Now link
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:15:13</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="26"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">validateKeepMyAccountRequest</p>
+            <p class="text-sm">
+              <span>12:15:17</span> / <span>00:01:01:808</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">validateKeepMyAccountRequest</h5>
+<span class='badge badge-success'>06.09.2025 12:15:17</span>
+<span class='badge badge-danger'>06.09.2025 12:16:19</span>
+<span class='badge badge-default'>00:01:01:808</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=26</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:15:18</td>
+        <td>
+          Clicking on Register Now link
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:16:19</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="27"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyProfileAndSettingsSectionAsALoggedOutUser</p>
+            <p class="text-sm">
+              <span>12:16:23</span> / <span>00:01:01:588</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">verifyProfileAndSettingsSectionAsALoggedOutUser</h5>
+<span class='badge badge-success'>06.09.2025 12:16:23</span>
+<span class='badge badge-danger'>06.09.2025 12:17:24</span>
+<span class='badge badge-default'>00:01:01:588</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=27</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:17:24</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for visibility of Located by By.xpath: //android.widget.TextView[@resource-id="Profile_tab_label"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="28"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">loginAsACandidateAndDownloadMyInformationValidation</p>
+            <p class="text-sm">
+              <span>12:17:32</span> / <span>00:01:01:909</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">loginAsACandidateAndDownloadMyInformationValidation</h5>
+<span class='badge badge-success'>06.09.2025 12:17:32</span>
+<span class='badge badge-danger'>06.09.2025 12:18:34</span>
+<span class='badge badge-default'>00:01:01:909</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=28</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:17:33</td>
+        <td>
+          clicked on Login link
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:18:34</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id='emailInput'] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="29"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">registerAsCandidateAndChangePasswordValidation</p>
+            <p class="text-sm">
+              <span>12:18:38</span> / <span>00:01:01:883</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">registerAsCandidateAndChangePasswordValidation</h5>
+<span class='badge badge-success'>06.09.2025 12:18:38</span>
+<span class='badge badge-danger'>06.09.2025 12:19:40</span>
+<span class='badge badge-default'>00:01:01:883</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=29</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:18:39</td>
+        <td>
+          clicked on Register Now link
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:19:40</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="30"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">accessAndVerifyJobAlertsPageAsLoggedOutUser</p>
+            <p class="text-sm">
+              <span>12:19:48</span> / <span>00:01:04:023</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">accessAndVerifyJobAlertsPageAsLoggedOutUser</h5>
+<span class='badge badge-success'>06.09.2025 12:19:48</span>
+<span class='badge badge-danger'>06.09.2025 12:20:52</span>
+<span class='badge badge-default'>00:01:04:023</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=30</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:19:48</td>
+        <td>
+          clicked on Alerts link
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:19:49</td>
+        <td>
+          Validated the Job Alerts Page Text as a logged out user
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:19:50</td>
+        <td>
+          clicked on Register an Account link
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:19:51</td>
+        <td>
+          Candidate should land on Registration Page and validating the Registration page text
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:20:52</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for visibility of Located by By.xpath: //android.widget.Button[@resource-id="backButton"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="31"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">deactivateJobAlertCancelJobAlertDeletionAndDeleteJobAlertForRegisteredCandidate</p>
+            <p class="text-sm">
+              <span>12:20:56</span> / <span>00:01:02:413</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">deactivateJobAlertCancelJobAlertDeletionAndDeleteJobAlertForRegisteredCandidate</h5>
+<span class='badge badge-success'>06.09.2025 12:20:56</span>
+<span class='badge badge-danger'>06.09.2025 12:21:58</span>
+<span class='badge badge-default'>00:01:02:413</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=31</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:20:57</td>
+        <td>
+          clicked on Register Now link
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:21:58</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="32"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">editJobAlertForRegisteredCandidate</p>
+            <p class="text-sm">
+              <span>12:22:02</span> / <span>00:01:02:431</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">editJobAlertForRegisteredCandidate</h5>
+<span class='badge badge-success'>06.09.2025 12:22:02</span>
+<span class='badge badge-danger'>06.09.2025 12:23:05</span>
+<span class='badge badge-default'>00:01:02:431</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=32</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:22:03</td>
+        <td>
+          clicked on Register Now link
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:23:05</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="33"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">validateCreateAJobAlertPageFieldsAsAExistingCandidate</p>
+            <p class="text-sm">
+              <span>12:23:09</span> / <span>00:01:01:522</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">validateCreateAJobAlertPageFieldsAsAExistingCandidate</h5>
+<span class='badge badge-success'>06.09.2025 12:23:09</span>
+<span class='badge badge-danger'>06.09.2025 12:24:10</span>
+<span class='badge badge-default'>00:01:01:522</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=33</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:23:09</td>
+        <td>
+          Click on Login button on home page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:24:10</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id='emailInput'] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="34"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyJobAlertForRegisteredCandidateAndValidationWithExistingJobAlert</p>
+            <p class="text-sm">
+              <span>12:24:14</span> / <span>00:01:02:910</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">verifyJobAlertForRegisteredCandidateAndValidationWithExistingJobAlert</h5>
+<span class='badge badge-success'>06.09.2025 12:24:14</span>
+<span class='badge badge-danger'>06.09.2025 12:25:17</span>
+<span class='badge badge-default'>00:01:02:910</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=34</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:24:15</td>
+        <td>
+          clicked on Register Now link
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:25:17</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="35"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">registerAsACandidateAndValidateProgressBarPercentageAndUpdatedDetails</p>
+            <p class="text-sm">
+              <span>12:25:24</span> / <span>00:01:01:432</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">registerAsACandidateAndValidateProgressBarPercentageAndUpdatedDetails</h5>
+<span class='badge badge-success'>06.09.2025 12:25:24</span>
+<span class='badge badge-danger'>06.09.2025 12:26:26</span>
+<span class='badge badge-default'>00:01:01:432</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=35</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:25:26</td>
+        <td>
+          clicked on Register Now link
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:26:26</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="36"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">registerAsACandidateAndValidateReplaceResumeMessages</p>
+            <p class="text-sm">
+              <span>12:26:30</span> / <span>00:01:02:232</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">registerAsACandidateAndValidateReplaceResumeMessages</h5>
+<span class='badge badge-success'>06.09.2025 12:26:30</span>
+<span class='badge badge-danger'>06.09.2025 12:27:32</span>
+<span class='badge badge-default'>00:01:02:232</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=36</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:26:31</td>
+        <td>
+          clicked on Register Now link
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:27:32</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@resource-id="text-input-outlined"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="37"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">validateAutoSuggestionForKeywordAndLocation</p>
+            <p class="text-sm">
+              <span>12:27:40</span> / <span>00:01:02:157</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">validateAutoSuggestionForKeywordAndLocation</h5>
+<span class='badge badge-success'>06.09.2025 12:27:40</span>
+<span class='badge badge-danger'>06.09.2025 12:28:42</span>
+<span class='badge badge-default'>00:01:02:157</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=37</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:28:42</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="38"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verify20JobsPerPageAndMoreJobsAndBackToTopButton</p>
+            <p class="text-sm">
+              <span>12:28:46</span> / <span>00:01:01:514</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">verify20JobsPerPageAndMoreJobsAndBackToTopButton</h5>
+<span class='badge badge-success'>06.09.2025 12:28:46</span>
+<span class='badge badge-danger'>06.09.2025 12:29:47</span>
+<span class='badge badge-default'>00:01:01:514</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=38</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:29:47</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@content-desc="Job Title"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="39"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyJobSearchWithInvalidKeywordLocation</p>
+            <p class="text-sm">
+              <span>12:29:51</span> / <span>00:01:02:442</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">verifyJobSearchWithInvalidKeywordLocation</h5>
+<span class='badge badge-success'>06.09.2025 12:29:51</span>
+<span class='badge badge-danger'>06.09.2025 12:30:54</span>
+<span class='badge badge-default'>00:01:02:442</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=39</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:30:54</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for visibility of Located by By.xpath: //android.view.ViewGroup[@content-desc="Job title, keywords or company"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="40"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyJobSearchWithKeywordLocationAndDistance</p>
+            <p class="text-sm">
+              <span>12:30:57</span> / <span>00:01:00:652</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">verifyJobSearchWithKeywordLocationAndDistance</h5>
+<span class='badge badge-success'>06.09.2025 12:30:57</span>
+<span class='badge badge-danger'>06.09.2025 12:31:58</span>
+<span class='badge badge-default'>00:01:00:652</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=40</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:31:58</td>
+        <td>
+          Test Failed: Expected condition failed: waiting for element to be clickable: Located by By.xpath: //android.widget.EditText[@content-desc="Job Title"] (tried for 60 second(s) with 500 milliseconds interval)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+<div class="test-content scrollable">
+<div class="test-content-tools">
+<ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+</div>
+<div class="test-content-detail"><div class="detail-body"></div></div>
+</div></div>
+<div class="container-fluid p-4 view dashboard-view">
+<div class="row">
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Started</p>
+<h3>Jun 9, 2025 11:49:04 am</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Ended</p>
+<h3>Jun 9, 2025 12:31:58 pm</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-pass">Tests Passed</p>
+<h3>1</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-fail">Tests Failed</p>
+<h3>39</h3>
+</div></div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Tests</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='parent-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='2%'>
+<b>1</b> tests passed
+</small>
+</div>
+<div>
+<small data-tooltip='97%'><b>39</b> tests failed,
+<b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Log events</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='events-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='1%'><b>1</b> events passed</small></div>
+<div>
+<small data-tooltip='67%'><b>39</b> events failed,
+<b data-tooltip='%'>18</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row"><div class="col-md-12">
+<div class="card"><div class="card-header"><p>Timeline</p></div>
+<div class="card-body pt-0"><div>
+<canvas id="timeline" height="120"></canvas>
+</div></div>
+</div>
+</div></div>
+<script>
+var timeline = {
+"forgottenPasswordAndBacklinksFunctionality":61.06,"loginWithInvalidUsernameAndPassword":61.771,"loginWithValidCredentials":61.886,"validateCrossIconAndPasswordToggleBehavior":61.419,"validationOfCloseIconLinkOnForgotPasswordPage":62.382,"navigationOfElements":61.901,"validateAutoSuggestionForKeywordAndLocation":61.101,"validateTermsAndConditionsAndPrivacyPolicy":20.96,"verifyHomePageLayout":61.31,"verifyMobileGestures":0.798,"checkPasswordVisibilityToggleBehavior":61.395,"clickOnCrossIconPage4":62.11,"registerACandidateWithExistingCredentials":62.541,"registerCandidateSuccessfullyWithOutPage4Details":63.228,"registerCandidateSuccessfullyWithPage4Details":62.803,"validateCrossButtonAndResumeUploadMessages":63.068,"validateLinksOnRegistrationPageOne":63.359,"validatePage4DropdownValues":62.044,"validateRegistrationPage3ErrorMessages":62.385,"validationOfResumeParsingValuesOnPage3":63.23,"verifyEmailAndPasswordErrorMessages":62.261,"verifyNavigationToLoginPageFromRegistrationPage":63.427,"verifyTermsAndConditionsAndPrivacyPolicy":65.616,"validateDeleteMyAccountAndVerifyDeletedAccount":62.226,"validateDeleteMyAccountCancelRequest":62.565,"validateKeepMyAccountRequest":61.808,"verifyProfileAndSettingsSectionAsALoggedOutUser":61.588,"loginAsACandidateAndDownloadMyInformationValidation":61.909,"registerAsCandidateAndChangePasswordValidation":61.883,"accessAndVerifyJobAlertsPageAsLoggedOutUser":64.023,"deactivateJobAlertCancelJobAlertDeletionAndDeleteJobAlertForRegisteredCandidate":62.413,"editJobAlertForRegisteredCandidate":62.431,"validateCreateAJobAlertPageFieldsAsAExistingCandidate":61.522,"verifyJobAlertForRegisteredCandidateAndValidationWithExistingJobAlert":62.91,"registerAsACandidateAndValidateProgressBarPercentageAndUpdatedDetails":61.432,"registerAsACandidateAndValidateReplaceResumeMessages":62.232,"validateAutoSuggestionForKeywordAndLocation":62.157,"verify20JobsPerPageAndMoreJobsAndBackToTopButton":61.514,"verifyJobSearchWithInvalidKeywordLocation":62.442,"verifyJobSearchWithKeywordLocationAndDistance":60.652
+};
+</script>
+<div class="row">
+</div>
+</div>
+<script>
+var statusGroup = {
+parentCount: 5,
+passParent: 1,
+failParent: 39,
+warningParent: 0,
+skipParent: 0,
+childCount: 5,
+passChild: 0,
+failChild: 0,
+warningChild: 0,
+skipChild: 0,
+infoChild: 0,
+grandChildCount: 5,
+passGrandChild: 0,
+failGrandChild: 0,
+warningGrandChild: 0,
+skipGrandChild: 0,
+infoGrandChild: 0,
+eventsCount: 5,
+passEvents: 1,
+failEvents: 39,
+warningEvents: 0,
+skipEvents: 0,
+infoEvents: 18
+};
+</script>        </div>
+      </div>
+    </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@d6562a79075e061305ccfdb82f01e5e195e2d307/spark/js/spark-script.js"></script>
+<script type="text/javascript"></script></body>
+</html>
